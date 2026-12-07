@@ -5,7 +5,7 @@ display_name_en: Haode Risk-Adaptive Router
 description: 按风险自适应处理问答、只读调研、轻量实施和复杂任务；有副作用先确认，实施后必须验证。
 description_zh: 按风险自适应处理问答、只读调研、轻量实施和复杂任务；有副作用先确认，实施后必须验证。
 description_en: Risk-adaptive handling of Q&A, read-only research, light implementation and complex tasks; confirm side effects first and always verify after implementation.
-version: 2.0.0
+version: 2.0.1
 license: MIT
 ---
 
@@ -149,7 +149,7 @@ A1 判定时逐维打点累加，得总分 S：
 
 只询问影响范围、安全或验收的最少必要问题。S1 不实施、不验证。
 
-### S2 分析 — HAIKU
+### S2 分析 — SONNET
 
 仅完整流程执行。围绕 S1 调研完成任务所需的事实，可读取、搜索并运行必要的只读工具。
 
