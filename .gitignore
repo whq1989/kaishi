@@ -1,0 +1,10 @@
+# 开发内部物（不进公开发布库）
+.claude/
+docs/
+CLAUDE.md
+*.log
+.kbtest/
+.kb/
+__pycache__/
+*.pyc
+.DS_Store
